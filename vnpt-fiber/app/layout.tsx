@@ -12,6 +12,15 @@ export const viewport: Viewport = {
   initialScale: 1,
   themeColor: "#0064df",
 };
+const shareTitle = "Internet cáp quang VNPT Bình Thủy, Cần Thơ";
+const shareDescription = "Xem các gói Internet, WiFi Mesh, Camera và MyTV. Đăng ký tư vấn lắp đặt trực tuyến.";
+const shareImage = {
+  url: "/zalo-internet-vnpt-v1.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Internet cáp quang VNPT Bình Thủy, Cần Thơ. Xem gói và đăng ký.",
+};
+
 export const metadata: Metadata = {
   metadataBase: origin ? new URL(origin) : undefined,
   title: {
@@ -25,19 +34,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "vi_VN",
-    title: "Internet VNPT Bình Thủy — Kết nối trọn vẹn",
-    description:
-      "Tìm giải pháp Internet phù hợp cho gia đình, làm việc và kinh doanh.",
-    images: [
-      {
-        url: "/hero.webp",
-        width: 1280,
-        height: 720,
-        alt: "Gia đình sử dụng Internet trong không gian sống hiện đại",
-      },
-    ],
+    title: shareTitle,
+    description: shareDescription,
+    images: [shareImage],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: shareTitle,
+    description: shareDescription,
+    images: [shareImage],
+  },
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
